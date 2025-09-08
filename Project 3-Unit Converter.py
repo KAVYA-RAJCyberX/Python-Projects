@@ -20,7 +20,7 @@ def c_to_f(celsius):
 def f_to_c(fahrenheit):
     return (fahrenheit - 32) * 5/9
 
-print("🌍 Unit Converter")
+print(" Unit Converter")
 print("1. Kilometers to Miles")
 print("2. Miles to Kilometers")
 print("3. Celsius to Fahrenheit")

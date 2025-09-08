@@ -34,6 +34,6 @@ app.mainloop()
 - Simple, clean, and interactive'''
 
 #Try modifying:
-'''– Font size or color
-– Add date display
-– Change time format (12-hr or 24-hr)'''
+''' Font size or color
+    Add date display
+    Change time format (12-hr or 24-hr)'''
